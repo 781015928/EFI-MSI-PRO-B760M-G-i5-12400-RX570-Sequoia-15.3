@@ -1,0 +1,39 @@
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.contentFlavour
+.contentVisibility
+
+# Large binary working files - 不应该入库
+downloads/
+basesystem/
+efi-build/
+OpenCorePkg-src/
+reference-efi/
+old-efi-13.6/
+backups/
+kexts/extracted/
+kexts/
+
+# Project work-in-progress
+efi-final/         # 我自己写的 dortania 风格 EFI（未使用版本）
+runtime-info/      # 个人诊断信息（含真实 SMBIOS 历史值）
+drivers/
+docs/superpowers/  # brainstorming 设计文档（个人）
+asr.log
+*.dmg
+*.iso
+*.cdr
+
+# 临时生成
+/tmp-*
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
